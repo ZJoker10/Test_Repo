@@ -1,2 +1,4 @@
 # Test_Repo
-Testing repositories
+# Creating my first repository ever
+Testing repositories and seeing how they actually work
+
